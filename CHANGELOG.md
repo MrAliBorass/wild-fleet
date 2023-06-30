@@ -6,3 +6,4 @@
 - 2023-06-29: fix nonce handling in mint
 - 2023-06-30: document deployment steps
 - 2023-06-30: add events for tracking
+- 2023-06-30: reduce contract size
