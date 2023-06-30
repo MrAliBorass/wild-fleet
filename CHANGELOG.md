@@ -5,3 +5,4 @@
 - 2023-06-29: refactor contract for gas efficiency
 - 2023-06-29: fix nonce handling in mint
 - 2023-06-30: document deployment steps
+- 2023-06-30: add events for tracking
