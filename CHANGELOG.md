@@ -11,3 +11,4 @@
 - 2023-07-01: add pinata upload helper
 - 2023-07-01: style landing page
 - 2023-07-04: add CI workflow
+- 2023-07-04: add pinata upload helper
