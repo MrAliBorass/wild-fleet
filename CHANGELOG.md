@@ -10,3 +10,4 @@
 - 2023-07-01: add batch mint support
 - 2023-07-01: add pinata upload helper
 - 2023-07-01: style landing page
+- 2023-07-04: add CI workflow
